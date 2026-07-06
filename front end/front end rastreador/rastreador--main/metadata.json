@@ -1,0 +1,6 @@
+{
+  "name": "Dominus HUD",
+  "description": "Um portal de automação de IA e painel de métricas financeiras focado em conversão e neuromarketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
